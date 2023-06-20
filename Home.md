@@ -4,5 +4,5 @@ Usefull links:
 * endpoint-documentation [documentation.api.qilin.cloud/offer](https://documentation.api.qilin.cloud/offer/)
 
 We are very happy if you join our community:
-* our open Slack Tech Talk channel: [#external-devs](https://join.slack.com/share/todo)
+* our open Slack Tech Talk channel: [#external-devs](http://uni2.it/joinslack)
 * [API-Offer discussions](https://github.com/QilinCloud/API-Offer/discussions)
